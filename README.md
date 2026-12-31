@@ -24,7 +24,9 @@ Zero sponsors. No email gate. Data files in `data/` are licensed **CC-BY-4.0**; 
 
 ## Related Links
 
-- Companion post & video notes: https://nodeandbench.com/
+- Full Episode 1 video (YouTube): https://www.youtube.com/watch?v=BxXit0sqStI
+- Companion post & config guide: https://nodeandbench.com/pi-5-16gb-vs-ai-hat-2-vs-orin-nano-super-2026/
+- Node & Bench main site: https://nodeandbench.com/
 - Sentinel GPU NVR stack (`AGPL-3.0`): https://github.com/dmitriy718/sentinel
 - Dedicated B2B HIL CI runners (`Horizon Services — EdgeLab`): https://edgelab.horizonsvc.com/edgelab?ref=github
 
