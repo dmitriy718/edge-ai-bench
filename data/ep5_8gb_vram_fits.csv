@@ -1,0 +1,5 @@
+preset,model_file,quant_bpw,size_gib,ctx_tokens,kv_cache_type,gpu_layers,peak_vram_mib,usable_vram_mib,prompt_tok_s,decode_tok_s,status,required_flags
+bonsai,"Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf",1.76,5.80,64000,q4_0,66/66,7696,7709,539.4,33.07,PASS,"GGML_CUDA_DISABLE_GRAPHS=1 USE_MTP=0 -np 1 --flash-attn on"
+bonsai-uncensored,"Huihui-Qwen3.8-27B-abliterated-Ternary-Bonsai-PTQ1_0.gguf",1.76,6.15,64000,q4_0,66/66,7588,7709,,30.7,FAIL_SIGABRT,"OOM SIGABRT on real prompt decode at 64K"
+bonsai-uncensored,"Huihui-Qwen3.8-27B-abliterated-Ternary-Bonsai-PTQ1_0.gguf",1.76,6.15,32768,q4_0,66/66,7032,7709,,28.1,PASS,"CTX=32768 GGML_CUDA_DISABLE_GRAPHS=1 -np 1 --flash-attn on"
+qwen14-uncensored,"huihui-ai_Qwen3-14B-abliterated-IQ3_M.gguf",3.5,6.41,64000,q4_0,,2812.5_kv_only,7709,,,FAIL_OOM,"Full-attention KV overflowed 8GB; use CTX=16384 fallback"

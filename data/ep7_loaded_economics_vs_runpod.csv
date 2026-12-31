@@ -1,0 +1,9 @@
+option,tier_or_board,upfront_capex_usd,monthly_revenue_or_rate,effective_monthly_net_or_cost,payback_or_notes,source_date
+diy_edge,"Pi 5 8GB + AI HAT+ 2 + NVMe + PSU",375,"0 rev / ~$24-33/yr power (@ $0.1864/kWh EIA Oct 2026 est 15-20W)",375_capex,"Best for solo hobbyists keeping one local node; avoid $240-$340 2TB DRAM-less Gen4 NVMe over USB","2026-12-30"
+managed_v1_underpriced,"Pi 5 8GB + HAT+ 2 @ $99/mo",725,"99.00/mo gross (79.20 @ 80% util)","-45.00/mo net loss","-30.21 depr (24mo) -33.99 OpEx -60.00 support (0.8hr @ $75/hr) => breaks cashflow","2026-12-30"
+managed_v1_underpriced,"Pi 5 16GB + HAT+ 2 @ $158/mo est",935,"80% util","9.5 mo simple / -16.00/mo loaded","Negative unit margin under real $31-$35 OpEx + $75/hr ops","2026-12-30"
+managed_v1_underpriced,"Orin Nano Super @ $158/mo est",909,"80% util","8.2-9.2 mo simple / -7 to -11/mo loaded","No native PoE (needs 19V IP PDU + upstream firewall)","2026-12-30"
+managed_b2b_sustainable,"EdgeLab Founding Seat (Pi 5+HAT or Orin)",725_to_960,"$299-$399/mo (3-mo prepay + $250 setup)","+$145 to +$235/mo gross contribution","Single-tenant VLAN, upstream default-deny IPv4+IPv6 firewall, luksFormat + RTL9210B/ASM2362 unmap wipe; beats $150/hr internal eng setup","2026-12-30"
+cloud_gpu_runpod,"RTX 4090 (24GB)",0,"$0.34/hr Community | $0.89/hr Secure (+~$0.05/GB-mo vol)","Usage-dependent","Ideal for burst training or batch eval jobs; per-second billing","2026-12-31"
+cloud_gpu_runpod,"RTX 5090 (32GB)",0,"$0.69-$0.79/hr Community | $1.39/hr Secure (+vol)","Usage-dependent","Latest consumer flagship for burst post-training","2026-12-31"
+cloud_gpu_runpod,"NVIDIA A100 (80GB)",0,"$1.39/hr Community | $2.09-$2.49+/hr Secure (+vol)","Usage-dependent","Multi-tenant 80GB enterprise batch & long-context cloud","2026-12-31"
