@@ -1,0 +1,4 @@
+# /boot/firmware/config.txt flags for Raspberry Pi 5 + AI HAT+ 2 (Hailo-10H)
+dtparam=pciex1
+dtparam=pciex1_gen=3
+usb_max_current_enable=1

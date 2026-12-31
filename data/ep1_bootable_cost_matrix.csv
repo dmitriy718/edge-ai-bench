@@ -1,0 +1,6 @@
+board_pair,msrp_usd,dec30_2026_street_usd,compute_spec,bus_and_power_catch,mandatory_flag_or_note
+"Pi 5 (16 GB Bare)",120,385,"0 TOPS NPU (CPU + 16 GB soldered LPDDR4X only)","+$265 markup over Jan 2025 MSRP; USB 3.0 cap ~400-450 MB/s","usb_max_current_enable=1 if non-PD supply"
+"Pi 5 (8 GB) + AI HAT+ 2 (CanaKit)","80 + 200",375,"40 TOPS INT4 (Hailo-10H + 8 GB LPDDR4X)","OS defaults PCIe to Gen2 (~500 MB/s); blocks top-mount PoE+ HAT; compiled .hef only","dtparam=pciex1_gen=3; RTL9210B/ASM2362 + unmap"
+"Pi 5 (8 GB) + AI HAT+ 2 (Adafruit)","80 + 200",400,"40 TOPS INT4 (Hailo-10H + 8 GB LPDDR4X)","Same hardware ($175 board + $225 Adafruit HAT)","dtparam=pciex1_gen=3; RTL9210B/ASM2362 + unmap"
+"Pi 5 (16 GB) + AI HAT+ 2","120 + 200","585-610","40 TOPS INT4 (Hailo-10H + 8 GB LPDDR4X)","+$210 over 8 GB pair for host RAM only","Only if workload genuinely overflows 8 GB host RAM"
+"Jetson Orin Nano Super Dev Kit","249 -> 399","399+","33.5 TOPS dense INT8 (67 TOPS 2:4 sparse); 8 GB LPDDR5 @ 102 GB/s","Full CUDA + TensorRT; 19V barrel (no native PoE); bottom M.2 Gen3 x4","Wait for $399 official authorized stock"
